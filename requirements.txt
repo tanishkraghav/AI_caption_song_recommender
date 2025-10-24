@@ -1,0 +1,6 @@
+streamlit
+groq
+pillow
+numpy
+python-dotenv
+requests
