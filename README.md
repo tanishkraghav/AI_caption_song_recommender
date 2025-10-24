@@ -1,5 +1,3 @@
-# AI_caption_song_recommender
-
 # 📸 AI Caption & Song Suggester
 
 This project is an end-to-end **AI Caption & Song Generator** built using the **Groq API** and free music APIs.  
@@ -35,3 +33,21 @@ The repository contains everything needed to run the app locally or deploy it on
 ```bash
 git clone https://github.com/tanishkraghav/ai-caption-song-suggester.git
 cd ai-caption-song-suggester
+
+```bash
+
+2️⃣ Create a virtual environment (recommended)
+python -m venv venv
+source venv/bin/activate      # On Windows: venv\Scripts\activate
+
+3️⃣ Install dependencies
+pip install -r requirements.txt
+
+4️⃣ Add your Groq API key
+
+Create a .env file in the project root and add:
+
+GROQ_API_KEY="your_groq_api_key_here"
+
+🚀 Running the App
+streamlit run app.py
